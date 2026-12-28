@@ -74,8 +74,8 @@
 		font-size: 0.8125rem;
 		letter-spacing: 0.08em;
 		font-weight: 700;
-		color: var(--color-primary, #0284c7);
-		background-color: var(--color-primary-light, #e0f2fe);
+		color: var(--color-primary, #f4f7f7);
+		background-color: var(--color-primary-light, #5797a3);
 		padding: 0.35rem 0.85rem;
 		border-radius: 9999px;
 		margin-bottom: 0.75rem;
@@ -128,7 +128,7 @@
 		align-self: flex-start;
 		margin-top: 1rem;
 		padding: 0.85rem 1.75rem;
-		background-color: var(--color-primary, #0284c7);
+		background-color: var(--color-primary, #5797a3);
 		color: #ffffff;
 		border-radius: 8px;
 		font-weight: 600;
@@ -137,7 +137,7 @@
 	}
 
 	.btn-primary:hover {
-		background-color: var(--color-primary-dark, #0369a1);
+		background-color: var(--color-primary-dark, #3D727D);
 		transform: translateY(-2px);
 	}
 
@@ -168,7 +168,7 @@
 		left: 0;
 		width: 4px;
 		height: 100%;
-		background-color: var(--color-primary, #0284c7);
+		background-color: var(--color-primary, #5797a3);
 	}
 
 	.card h3 {

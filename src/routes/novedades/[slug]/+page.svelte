@@ -47,7 +47,7 @@ let noticia = $derived(data.noticia);
 
 <style>
 .articulo-hero {
-    background: linear-gradient(135deg, var(--primario) 0%, var(--primario-oscuro) 100%);
+    background: linear-gradient(135deg, var(--primario-claro) 0%, var(--primario-oscuro) 100%);
     color: var(--blanco);
     padding: 3.5rem 0 3rem;
     margin-bottom: 3rem;

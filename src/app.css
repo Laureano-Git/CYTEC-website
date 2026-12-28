@@ -4,15 +4,20 @@ Cambiar un color aquí lo cambia en todos los componentes.
 ============================================================ */
 :root {
   /* 1. COLORES */
-  --primario: #20a4c1;          /*  #0a7fb5 azul/cyan institucional */
-  --primario-oscuro: #075f87;
-  --secundario: #f6dd1b;   /* #075f87 hover y fondos oscuros */
+  --primario: #5797a3;          /* Turquesa institucional */
+  --primario-oscuro: #3D727D; /* Derivado oscuro para hover y contraste WCAG */
+  --primario-claro: #9EC8C7;    /* Turquesa claro: bordes, badges, fondos suaves */
+  --secundario: #f5da42;   /* Amarillo institucional: detalles y acentos puntuales */
+  --oscuro: #58564E;  /* Gris institucional: footer y bloques oscuros */
+  
+  /* Canal externo (WhatsApp) */
   --acento: #25d366;            /* verde WhatsApp: botones de turnos */
   --acento-oscuro: #1da851;
+  /* Neutros y superficies */
   --blanco: #ffffff;
-  --gris-claro: #f3f6f8;        /* secciones alternadas */
-  --gris-borde: #dde4e9;
-  --texto: #222b33;             /* antracita: legibilidad del cuerpo */
+  --gris-claro: #f4f7f7;        /* Secciones alternadas (tintado sutil hacia el turquesa) */
+  --gris-borde: #dce5e5;
+  --texto: #58564e;             /* Cuerpo de texto y títulos principales */
 
   /* 2. TIPOGRAFÍA */
   --fuente: 'Montserrat', 'Open Sans', Roboto, Arial, sans-serif;

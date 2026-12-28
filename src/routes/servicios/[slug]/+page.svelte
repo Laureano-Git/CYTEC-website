@@ -213,7 +213,7 @@ let servicio = $derived(data.servicio);
 
 <style>
 .servicio-hero {
-    background: linear-gradient(135deg, var(--primario) 0%, var(--primario-oscuro) 100%);
+    background: linear-gradient(135deg, var(--primario-claro) 0%, var(--primario-oscuro) 100%);
     color: var(--blanco);
     padding: 3.5rem 0 3rem;
     margin-bottom: 3.5rem;
@@ -460,7 +460,7 @@ let servicio = $derived(data.servicio);
     position: absolute;
     bottom: 0.75rem;
     left: 0.75rem;
-    background: rgba(10, 127, 181, 0.85);
+    background: rgba(87, 151, 163, 0.5);
     backdrop-filter: blur(4px);
     color: var(--blanco);
     font-size: 0.7rem;

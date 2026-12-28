@@ -128,7 +128,7 @@ import { bebeData, WHATSAPP_TURNOS_LA_PLATA } from '$lib/datos.js';
             <strong>Horarios:</strong> Lunes a Viernes de 8:00 a 20:00 hs.
         </div>
         <div class="item-info">
-            <strong>Acompañamiento:</strong> Se permite el ingreso de ambos progenitores en sala.
+            <strong>Acompañamiento:</strong> Se permite el ingreso de un solo acompañante a la sala.
         </div>
         </div>
     </div>
@@ -139,7 +139,7 @@ import { bebeData, WHATSAPP_TURNOS_LA_PLATA } from '$lib/datos.js';
 
 <style>
 .bebe-hero {
-    background: linear-gradient(135deg, #0d93a8 0%, #0a7fb5 100%);
+    background: linear-gradient(135deg, var(--primario-claro) 0%, var(--primario-oscuro) 100%);
     color: var(--blanco);
     padding: 3.5rem 0 3rem;
     margin-bottom: 3.5rem;
@@ -371,7 +371,7 @@ SIDEBAR STICKY MEJORADO (Solución al espacio en blanco)
     position: absolute;
     bottom: 0.75rem;
     left: 0.75rem;
-    background: rgba(13, 147, 168, 0.9);
+    background: rgba(87, 151, 163, 0.5);
     backdrop-filter: blur(4px);
     color: var(--blanco);
     font-size: 0.68rem;
@@ -414,8 +414,8 @@ SIDEBAR STICKY MEJORADO (Solución al espacio en blanco)
     text-transform: uppercase;
     font-weight: 700;
     letter-spacing: 0.1em;
-    color: #0d93a8;
-    background: #e6fffa;
+    color: var(--blanco);
+    background:var(--primario);
     padding: 0.3rem 0.65rem;
     border-radius: 4px;
     margin-bottom: 0.75rem;

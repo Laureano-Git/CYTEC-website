@@ -147,7 +147,7 @@ import { deportesData, WHATSAPP_TURNOS_LA_PLATA } from '$lib/datos.js';
 
 <style>
 .deportes-hero {
-    background: linear-gradient(135deg, #075f87 0%, var(--primario) 100%);
+    background: linear-gradient(135deg, var(--primario-claro) 0%, var(--primario-oscuro) 100%);
     color: var(--blanco);
     padding: 3.5rem 0 3rem;
     margin-bottom: 3.5rem;
@@ -412,7 +412,7 @@ SIDEBAR STICKY DEPORTES (Flota en todo el recorrido)
     position: absolute;
     bottom: 0.75rem;
     left: 0.75rem;
-    background: rgba(10, 127, 181, 0.88);
+    background: rgba(87, 151, 163, 0.5);
     backdrop-filter: blur(4px);
     color: var(--blanco);
     font-size: 0.68rem;
