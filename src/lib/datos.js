@@ -12,11 +12,11 @@ export const EMAIL_CONTACTO = 'info@cytec.com.ar'
 
 //Tipos de ECOGRAFIAS
 export const DOPPLER = {titulo: 'Doppler:', subtipos:[
-      ' Doppler color cardíaco.', 'Doppler color carotídeo.','Doppler color periférico arterial y venoso.','Doppler color transesofágico.',
-      'Doppler Color en la Evaluación de la Circulación de la Mano (Art./Ven.).', 'Doppler color en la Evaluación de la Circulación del Pie (Art./Ven.).', 
-      'Doppler Color en la Evaluación de Tumores de Mama.', 'Doppler Color Ginecológico Endovaginal (Descarte de C.A. ovárico, etc)', 'Doppler Color Obstétrico Endovaginal.',
-      'Doppler Color Prostático Endorectal.', 'Doppler Color en la Evaluación de procesos Musculoesqueléticos.', 'Doppler Color Peneano.'
-      ]};
+      'Doppler color cardíaco.', 'Doppler color carotídeo.','Doppler color periférico arterial y venoso.','Doppler color transesofágico.',
+      'Doppler color en la evaluación de la circulación de la mano (art./ven.).', 'Doppler color en la evaluación de la circulación del pie (art./ven.).',
+      'Doppler color en la evaluación de tumores de mama.', 'Doppler color ginecológico endovaginal (descarte de C.A. ovárico, etc.).', 'Doppler color obstétrico endovaginal.',
+      'Doppler color prostático endorrectal.', 'Doppler color en la evaluación de procesos musculoesqueléticos.', 'Doppler color peneano.'
+    ]};
 export const GENERAL ={ titulo: 'General:', subtipos:[
       'Completa de Abdomen.', 'Hepática Biliar.', 'Renal Bilateral.',
       'Pancreática.', 'Vesical Prostática.', 'Testicular Tocoginecológica.',
@@ -134,7 +134,7 @@ export const novedades = [
     fecha: '14 Feb',
     categoria: 'Convenios',
     titulo: 'Atendemos por PAMI',
-    resumen: '👉🏼 𝐒𝐢 𝐬𝐨𝐬 𝐣𝐮𝐛𝐢𝐥𝐚𝐝𝐨/𝐚 𝐨 𝐩𝐞𝐧𝐬𝐢𝐨𝐧𝐚𝐝𝐨/𝐚, 𝐩𝐨𝐝é𝐬 𝐯𝐞𝐧𝐢𝐫 𝐚 𝐂𝐲𝐭𝐞𝐜!! 😊',
+    resumen: '👉🏼 𝐒𝐢 𝐬𝐨𝐬 𝐣𝐮𝐛𝐢𝐥𝐚𝐝𝐨/𝐚 𝐨 𝐩𝐞𝐧𝐬𝐢𝐨𝐧𝐚𝐝𝐨/𝐚, 𝐩𝐨𝐝é𝐬 𝐯𝐞𝐧𝐢𝐫 𝐚 CYTEC!! 😊',
     imagen: '/img/pami.png',
     cuerpo: [
       '𝐂𝐨𝐛𝐞𝐫𝐭𝐮𝐫𝐚 𝐝𝐞𝐥 𝟏𝟎𝟎% 𝐞𝐧:⁣',
@@ -282,7 +282,7 @@ export const staffData = {
     },
     {
       area: "Clínica Médica",
-      profesionales: ["Dr. Guenaga Fernando"]
+      profesionales: ["Dr. Fernando Guenaga"]
     },
     {
       area: "Especialista en Neurología en RM y TAC",
@@ -300,7 +300,7 @@ export const calidadData = {
     alt: 'Certificación de Calidad Internacional ISO 9001:2015 en CYTEC'
   },
   declaracion: [
-    'Con el propósito de dar satisfacción a sus pacientes y médicos derivadores, desde la recepción previa a la práctica hasta la medición final de la conformidad, CyTec S.A. mantiene un Sistema de Gestión de la Calidad según lineamientos de la norma ISO 9001:2015.',
+    'Con el propósito de dar satisfacción a sus pacientes y médicos derivadores, desde la recepción previa a la práctica hasta la medición final de la conformidad, CYTEC S.A. mantiene un Sistema de Gestión de la Calidad según lineamientos de la norma ISO 9001:2015.',
     'Esta política es entendida, implantada y mantenida en todos los niveles de la organización, contando con el total compromiso y apoyo de la Dirección.'
   ],
   certificacion: {
@@ -364,7 +364,7 @@ export const formacionData = {
       id: 'convenios',
       badge: 'Alianza Estratégica',
       titulo: 'Convenio Centro Diagnóstico Nuclear',
-      cuerpo: 'CyTec mantiene un convenio de reciprocidad con la Fundación Centro Diagnóstico Nuclear para la formación de recursos humanos altamente especializados en el campo del diagnóstico y tratamiento, como así también para el desarrollo de la ciencia y el impulso de aplicaciones avanzadas en Medicina Nuclear, Diagnóstico por Imágenes y disciplinas afines.',
+      cuerpo: 'CYTEC mantiene un convenio de reciprocidad con la Fundación Centro Diagnóstico Nuclear para la formación de recursos humanos altamente especializados en el campo del diagnóstico y tratamiento, como así también para el desarrollo de la ciencia y el impulso de aplicaciones avanzadas en Medicina Nuclear, Diagnóstico por Imágenes y disciplinas afines.',
       datosClave: [
         { etiqueta: 'Áreas de trabajo', valor: 'Medicina Nuclear y Teranóstica' },
         { etiqueta: 'Propósito', valor: 'Desarrollo científico e innovación' }
@@ -376,7 +376,7 @@ export const formacionData = {
 export const pacsData = {
   titulo: 'Sistema PACS',
   subtitulo: 'Picture Archiving and Communication System — Archivo y visualización digital de estudios médicos',
-  introduccion: 'CyTec cuenta con una moderna plataforma digital PACS que permite a pacientes y profesionales médicos acceder a las imágenes diagnósticas e informes de manera remota, ágil y segura desde cualquier dispositivo.',
+  introduccion: 'CYTEC cuenta con una moderna plataforma digital PACS que permite a pacientes y profesionales médicos acceder a las imágenes diagnósticas e informes de manera remota, ágil y segura desde cualquier dispositivo.',
   caracteristicas: [
     {
       titulo: 'Disponibilidad 24/7',
@@ -412,12 +412,12 @@ export const serviciosDetalle = {
     },
     descripcion: [
       'El PET-CT es uno de los métodos diagnósticos más avanzados de la medicina moderna. Integra en una única exploración la información metabólica y biológica molecular que aporta el PET con el detalle anatómico milimétrico que brinda la tomografía multicorte de alta resolución.',
-      'Esta correlación anatomo-funcional permite evaluar la actividad biológica de los tejidos antes de que se produzcan alteraciones morfológicas estructurales detectables por métodos convencionales.'
+      'Esta correlación anatomofuncional permite evaluar la actividad biológica de los tejidos antes de que se produzcan alteraciones morfológicas estructurales detectables por métodos convencionales.'
     ],
     // 1. Aplicaciones Principales
     aplicacionesPrincipales: [
       'Detección precoz y caracterización de lesiones.',
-      'Diferenciación certera entre tejidos tumorales viables y fibrosis o necrosis post-tratamiento.',
+      'Diferenciación certera entre tejidos tumorales viables y fibrosis o necrosis postratamiento.',
       'Estadificación inicial precisa y reestadificación tras cirugía, quimioterapia o radioterapia.',
       'Monitorización temprana de la eficacia terapéutica en ciclos oncológicos.',
       'Detección precoz de recurrencias o recidivas ante elevación de marcadores tumorales.',
@@ -430,7 +430,7 @@ export const serviciosDetalle = {
         area: 'Oncología',
         descripcion: 'Es el campo de mayor impacto. Proporciona información determinante en el manejo y pronóstico de patologías como:',
         items: [
-          'Linfomas (Hodgkin y No Hodgkin): estadificación y control post-quimioterapia.',
+          'Linfomas (Hodgkin y No Hodgkin): estadificación y control posquimioterapia.',
           'Cáncer de pulmón y caracterización de nódulo pulmonar solitario.',
           'Cáncer colorrectal, esofágico, gástrico y de páncreas.',
           'Melanoma maligno y tumores de cabeza y cuello.',
@@ -458,15 +458,15 @@ export const serviciosDetalle = {
     // 3. Fusión Tecnológica Avanzada: PET-CT + RM
     fusionPETRM: {
       titulo: 'Tecnología Avanzada: PET-CT + RM',
-      descripcion: 'En CYTEC integramos la información metabólica del PET-CT con imágenes morfológicas de Resonancia Magnética (RM). Este protocolo combinado de co-registro híbrido proporciona un contraste insuperable en tejidos blandos, fundamental en la evaluación de patologías del sistema nervioso central, tumores pélvicos, patología musculoesquelética y lesiones hepáticas complejas, minimizando la exposición y maximizando la exactitud diagnóstica.'
+      descripcion: 'En CYTEC integramos la información metabólica del PET-CT con imágenes morfológicas de Resonancia Magnética (RM). Este protocolo combinado de corregistro híbrido proporciona un contraste insuperable en tejidos blandos, fundamental en la evaluación de patologías del sistema nervioso central, tumores pélvicos, patología musculoesquelética y lesiones hepáticas complejas, minimizando la exposición y maximizando la exactitud diagnóstica.'
     },
     // 4. Preparación Previa
     preparacion: [
       'Presentarse 15 minutos antes del horario del turno otorgado.',
-      'AYUNO Y SIN FUMAR: 6hs antes de realizar el estudio. Puede durante ese lapso beber agua no saborizada, té con edulcorante NO café).',
-      '24hs antes de realizar el estudio hacer una dieta liviana y no realizar actividad física.',
+      'AYUNO Y SIN FUMAR: 6 horas antes de realizar el estudio. Puede durante ese lapso beber agua no saborizada, té con edulcorante (NO café).',
+      '24 horas antes de realizar el estudio, hacer una dieta liviana y no realizar actividad física.',
       'No realizar actividad física intensa el día anterior, ni tampoco el día del estudio.',
-      'Tomar medicación habitual excepto patología relacionada con diabetes y tiroides. (En estos dos casos consultar al administrativo quien le dará la indicación correcta).',
+      'Tomar medicación habitual, excepto patología relacionada con diabetes y tiroides (en estos dos casos, consultar al administrativo, quien le dará la indicación correcta).',
       'ASISTENCIA el día pactado para la realización de la práctica.',
       'Asistir con ropa cómoda, sin cierres, tachas, botones metálicos ni joyas.',
       'Disponer de una permanencia aproximada en el centro de 2 a 3 horas (incluye tiempo de reposo, incorporación del trazador y escaneo).',
@@ -513,7 +513,7 @@ export const serviciosDetalle = {
         descripcion: 'Exploración veloz del sistema nervioso central y macizo facial:',
         items: [
           'Accidente Cerebrovascular (ACV) isquémico o hemorrágico agudo.',
-          'Traumatismo encéfalo-craneano (TEC) y evaluación de hematomas intracraneales.',
+          'Traumatismo encefalocraneano (TEC) y evaluación de hematomas intracraneales.',
           'Senos paranasales, órbitas, peñascos y mastoides en cortes ultrafinos.'
         ]
       },
@@ -545,7 +545,7 @@ export const serviciosDetalle = {
       'Presentarse 15 minutos antes del horario del turno otorgado.',
       'Las Tomografías Computadas sin contraste no requieren ninguna preparación.',
       '6 horas de ayuno de sólidos si el estudio es con contraste.',
-      'En caso de EMBARAZO informe al personal técnico y administrativo sin excepción.',
+      'En caso de EMBARAZO, informe al personal técnico y administrativo sin excepción.',
       'Llevar estudios anteriores (si tuviere) relacionados con el estudio actual.',
       'Concurrir con el cabello seco, evitar maquillaje, bijouterie y objetos de valor.',
       'Concurrir con ropa y calzado cómodo.'
@@ -556,9 +556,9 @@ export const serviciosDetalle = {
     ],
     // 6. Tipo de TC
     tipo:[
-      'Tomografía Computada de cuerpo entero.', 'Tomografía computada con filtros de imágenes para la exquisita valoración de parénquina pulmonar', 
+      'Tomografía Computada de cuerpo entero.', 'Tomografía computada con filtros de imágenes para la exquisita valoración de parénquima pulmonar.', 
       'TC con Filtros especiales para la valoración de la arquitectura trabecular ósea.','Estudios tomográficos de abdomen de gran utilidad en el estudio angiodinámico de lesiones focales hepáticas y pancreáticas.',
-      'Programa de Reconstrucción 3D.', 'Reconstrucción de imágenes 3D color (Work Station).'
+      'Programa de Reconstrucción 3D.', 'Reconstrucción de imágenes 3D color (Workstation).'
     ],
     // 7. Localidad donde se realiza
     localidad:[
@@ -586,7 +586,7 @@ export const serviciosDetalle = {
       'Diagnóstico de patología articular y muscular (ligamentos, meniscos, tendones y cartílagos).',
       'Estudio anatómico y funcional de la columna vertebral en toda su extensión (cervical, dorsal, lumbosacra).',
       'Caracterización avanzada de lesiones tumorales y diferenciación tisular de alta precisión.',
-      'Angioresonancia (Angio-RM): estudio detallado de la circulación arterial y venosa sin necesidad de cateterismo ni contraste iodado.',
+      'Angiorresonancia (Angio-RM): estudio detallado de la circulación arterial y venosa sin necesidad de cateterismo ni contraste iodado.',
       'Resonancia de mamas: screening en pacientes de alto riesgo y evaluación de implantes mamarios (ruptura intra/extracapsular).'
     ],
     // 2. Aplicaciones Clínicas por Especialidad
@@ -602,7 +602,7 @@ export const serviciosDetalle = {
         ]
       },
       {
-        area: 'Músculo-Esquelético (Traumatología)',
+        area: 'Musculoesquelético (Traumatología)',
         descripcion: 'Resolución de máxima nitidez en articulaciones complejas:',
         items: [
           'Rodilla: roturas meniscales, lesiones del ligamento cruzado anterior (LCA) y lesiones condrales.',
@@ -627,7 +627,7 @@ export const serviciosDetalle = {
     },
     // 4. Preparación Previa y Protocolo de Bioseguridad
     preparacion: [
-      'CUESTIONARIO DE SEGURIDAD OBLIGATORIO: Por favor de aviso a nuestro staff si posee marcapasos cardíacos no compatibles, implantes cocleares, clips metálicos cerebrales ferromagnéticos o esquirlas metálicas.',
+      'CUESTIONARIO DE SEGURIDAD OBLIGATORIO: Por favor, dé aviso a nuestro staff si posee marcapasos cardíacos no compatibles, implantes cocleares, clips metálicos cerebrales ferromagnéticos o esquirlas metálicas.',
       'Presentarse 15 minutos antes del horario del turno otorgado.',
       'Estudios con Contraste (Gadolinio): 6 horas de ayuno de sólidos.',
       'Llevar estudios anteriores (si tuviere) relacionados con el estudio actual.',
@@ -641,7 +641,7 @@ export const serviciosDetalle = {
     ],
     // 6. Tipo de RMN
     tipo:[
-      'Resonancia Magnética convencional.', 'RM con técnica Difusión-Perfusión.', 'RM Dinámica.','Artro resonancia.','Resonancia de ATM.', 'RM con espectroscopía.'
+      'Resonancia Magnética convencional.', 'RM con técnica Difusión-Perfusión.', 'RM Dinámica.','Artrorresonancia.','Resonancia de ATM.', 'RM con espectroscopía.'
     ],
     // 7. Localidad donde se realiza
     localidad:[
@@ -666,7 +666,7 @@ export const serviciosDetalle = {
       'Exploración de la columna vertebral (cervical, dorsal, lumbosacra y sacrocóccix) con mediciones posturales.',
       'Radiología abdominal simple para detección de niveles hidroaéreos (obstrucción intestinal), cálculos renales o cuerpos extraños.',
       'Evaluación de senos paranasales y macizo craneofacial en patologías como sinusitis o desviación de tabique.',
-      'Seguimiento postquirúrgico y control evolutivo de material de osteosíntesis (prótesis, placas y clavos).'
+      'Seguimiento posquirúrgico y control evolutivo de material de osteosíntesis (prótesis, placas y clavos).'
     ],
     // 2. Aplicaciones Clínicas por Región Anatómica
     aplicacionesClinicas: [
@@ -717,8 +717,8 @@ export const serviciosDetalle = {
     ],
     // 6. Tipo de RX
     tipo:[
-      'Rx Cráneo, Cara, Senos Paranasales.', ' Rx Hueso Temporal-Agujeros ópticos.', 'Rx Panorámica de Cráneo.','Rx Raquis-Columna.','Rx Hombro, Húmero, Pelvis, Cadera.',
-      'Rx Codo. Mano. Pie, etc.','Rx de Tórax.', 'Medición Comparativa de Miembros Inferiores.', 'Espinografia digital'
+      'Rx Cráneo, Cara, Senos Paranasales.', 'Rx Hueso Temporal - Agujeros ópticos.', 'Rx Panorámica de Cráneo.','Rx Raquis-Columna.','Rx Hombro, Húmero, Pelvis, Cadera.',
+      'Rx Codo, Mano, Pie, etc.','Rx de Tórax.', 'Medición Comparativa de Miembros Inferiores.', 'Espinografía digital.'
     ],
     // 7. Localidad donde se realiza
     localidad:[
@@ -739,7 +739,7 @@ export const serviciosDetalle = {
     // 1. Aplicaciones Principales
     aplicacionesPrincipales: [
       'Detección precoz de metástasis óseas en patologías oncológicas (próstata, mama, pulmón) mediante Centellograma Óseo Corporal Total.',
-      'Evaluación de viabilidad y perfusión miocárdica (Spect Cardíaco con esfuerzo y reposo) para detección de isquemia coronaria.',
+      'Evaluación de viabilidad y perfusión miocárdica (SPECT Cardíaco con esfuerzo y reposo) para detección de isquemia coronaria.',
       'Estudio funcional de nódulos tiroideos, bocio y desórdenes del eje tiroidal (Centellograma Tiroideo y Captación de Iodo-131).',
       'Análisis funcional renal y urodinámico (Centellograma Renal con DMSA y Radiorrenograma con DTPA).',
       'Localización precisa del Ganglio Centinela en biopsias de mama y melanoma antes de la cirugía.',
@@ -769,7 +769,7 @@ export const serviciosDetalle = {
         area: 'Nefrourología y Endocrinología',
         descripcion: 'Valoración funcional dividida por órgano:',
         items: [
-          'Centellograma Renal con DMSA: cuantificación del parénquima funcionante y cicatrices post-pielonefritis.',
+          'Centellograma Renal con DMSA: cuantificación del parénquima funcionante y cicatrices pospielonefritis.',
           'Radiorrenograma con DTPA/MAG3: análisis de permeabilidad de vías urinarias y patrones obstructivos.',
           'Centellograma de Paratiroides con MIBI para localización de adenomas en hiperparatiroidismo.'
         ]
@@ -795,8 +795,8 @@ export const serviciosDetalle = {
     ],
     // 6. Tipo de MEDICINA NUCLEAR
     tipo:[
-      'Centellograma óseo total.', ' Posibilidad de realizar estudios estáticos y dinámicos.', 'Perfusión miocárdica en esfuerzo y redistribución con Spect.','Centellograma renal y radiorrenograma.','Estudios tiroideos, para diagnóstico y tratamiento.',
-      'Estudios Cardiológicos.', 'Cortes Tomográficos mediante el uso del Spect.', 'Linfografía radioisotópica.'
+      'Centellograma óseo total.', 'Posibilidad de realizar estudios estáticos y dinámicos.', 'Perfusión miocárdica en esfuerzo y redistribución con SPECT.','Centellograma renal y radiorrenograma.','Estudios tiroideos para diagnóstico y tratamiento.',
+      'Estudios Cardiológicos.', 'Cortes Tomográficos mediante el uso del SPECT.', 'Linfografía radioisotópica.'
     ],
     // 7. Localidad donde se realiza
     localidad:[
@@ -819,7 +819,7 @@ export const serviciosDetalle = {
       'Identificación y caracterización de microcalcificaciones pleomórficas, distorsiones de la arquitectura tisular y asimetrías focales.',
       'Diferenciación entre lesiones benignas (quistes, fibroadenomas) y sospechas de malignidad según categorización internacional BI-RADS.',
       'Evaluación mamográfica en pacientes portadoras de prótesis mamarias mediante técnica de desplazamiento de Eklund.',
-      'Monitoreo y control post-quirúrgico, cicatrizal o post-radioterapia en pacientes con antecedentes oncológicos.',
+      'Monitoreo y control posquirúrgico, cicatrizal o posradioterapia en pacientes con antecedentes oncológicos.',
       'Guía y correlación para procedimientos intervencionistas de punción, biopsia y marcación previa con arpón.'
     ],
     // 2. Aplicaciones Clínicas y Modalidades
@@ -871,7 +871,7 @@ export const serviciosDetalle = {
     ],
     // 6. Tipo de MAMOGRAFIA
     tipo:[
-      'Mamografía bilateral con Proyección Axilar.', ' Mamografía de Alta Resolución.', 'Mamografía con magnificación.','Marcación Pre-Biopsia quirúrgica.',
+      'Mamografía bilateral con Proyección Axilar.', 'Mamografía de Alta Resolución.', 'Mamografía con magnificación.','Marcación prebiopsia quirúrgica.',
       'Biopsia con aguja gruesa con pistola automática.'
     ],
     // 7. Localidad donde se realiza
@@ -901,12 +901,12 @@ export const serviciosDetalle = {
     // 2. Aplicaciones Clínicas por Especialidad
     aplicacionesClinicas: [
       {
-        area: 'Ecografía Abdominal y Renovesiocprostática',
+        area: 'Ecografía Abdominal y Renovesicoprostática',
         descripcion: 'Estudio morfológico detallado del abdomen y vías urinarias:',
         items: [
           'Hígado y vías biliares: esteatosis hepática (hígado graso), quistes, nódulos y dilatación de vía biliar.',
           'Riñones y vías urinarias: cólico renal, litiasis, quistes renales e hidronefrosis.',
-          'Próstata y residuo post-miccional: medición del volumen prostático y control de vaciamiento vesical.'
+          'Próstata y residuo posmiccional: medición del volumen prostático y control de vaciamiento vesical.'
         ]
       },
       {
@@ -936,11 +936,11 @@ export const serviciosDetalle = {
     // 4. Preparación Previa según el Tipo de Estudio
     preparacion: [
       'Presentarse 15 minutos antes del horario del turno otorgado.',
-      'Ecografía Abdominal / Hepatobiliopancreática: Ayuno estricto de sólidos de 6 a 8 horas previas al turno. DIABÉTICOS: si fuera necesario consultar con su médico acerca del ayuno.',
-      'Ecografía Ginecológica, Ginecológica endovaginal y Obstetrica: Debe beber 1 litro de agua sin gas 1 hora antes del turno y retener la orina hasta la realización del estudio. EMBARAZADAS: hasta el 3er mes misma preparación. Del 3ro al 6to mes terminar de tomar ½ litro de líquido sin gas ½ hora antes del estudio y retener la orina.',
+      'Ecografía Abdominal / Hepatobiliopancreática: Ayuno estricto de sólidos de 6 a 8 horas previas al turno. DIABÉTICOS: si fuera necesario, consultar con su médico acerca del ayuno.',
+      'Ecografía Ginecológica, Ginecológica endovaginal y Obstétrica: Debe beber 1 litro de agua sin gas 1 hora antes del turno y retener la orina hasta la realización del estudio. EMBARAZADAS: hasta el 3.er mes misma preparación. Del 3.º al 6.º mes terminar de tomar ½ litro de líquido sin gas ½ hora antes del estudio y retener la orina.',
       'Ecografía Renal / Prostática combinada: Finalizar la ingesta de 1 litro de agua 1 hora antes y retener la orina. NIÑOS de 0 a 24 meses: tomar algo de líquido sin gas. De 2 a 8 años: terminar de tomar medio litro de líquido sin gas media hora antes de realizar el estudio y retener la orina.',
-      'Ecografías de Tiroides: Consultar a su medico en caso de consumir medicación para la tiroides',
-      'Ecografias Mamarias, Partes Blandas, Muscular o Testicular: NO requieren ayuno ni retención de orina.',
+      'Ecografías de Tiroides: Consultar a su médico en caso de consumir medicación para la tiroides.',
+      'Ecografías Mamarias, Partes Blandas, Muscular o Testicular: NO requieren ayuno ni retención de orina.',
       'Eco-Doppler de Vasos de Cuello o Miembros: Generalmente no requieren preparación, excepto Doppler de Arterias Renales o Abdominal (requiere ayuno de 8 horas).',
       'Documentación: Concurrir con ropa cómoda de dos piezas, orden médica autorizada y estudios ecográficos previos para evaluación comparativa.'
     ],
@@ -1013,8 +1013,8 @@ export const serviciosDetalle = {
     },
     // 4. Preparación Previa y Pautas para el Paciente
     preparacion: [
-      'SUPLEMENTOS DE CALCIO: Consultar con su medico al ingerir suplementos de calcio, tabletas vitamínicas con calcio o antiácidos que contengan calcio para la realización del estudio.',
-      'Estudios Contrastados Recientes: Si se realizó un estudio con contraste iodado o baritado (tomografía con contraste, seriada esofagogástrica) o estudios de medicina nuclear, debe aguardar al menos 24 hs antes de realizar la densitometría.',
+      'SUPLEMENTOS DE CALCIO: Consultar con su médico al ingerir suplementos de calcio, tabletas vitamínicas con calcio o antiácidos que contengan calcio para la realización del estudio.',
+      'Estudios Contrastados Recientes: Si se realizó un estudio con contraste iodado o baritado (tomografía con contraste, seriada esofagogástrica) o estudios de medicina nuclear, debe aguardar al menos 24 horas antes de realizar la densitometría.',
       'Alimentación y Ayuno: NO requiere ayuno; el paciente puede ingerir comidas y líquidos habituales con normalidad.',
       'Vestimenta recomendada: Concurrir con ropa cómoda sin elementos metálicos en la zona pélvica y lumbar (evitar cinturones con hebillas, cierres metálicos, botones a presión de jean o apliques metálicos).',
       'Embarazo: Como todo estudio que emplea radiación, se encuentra contraindicado en caso de sospecha o certeza de embarazo.',
@@ -1036,12 +1036,12 @@ export const serviciosDetalle = {
   'espirometria-computada': {
     slug: 'espirometria-computada',
     titulo: 'Espirometría Computada con Curva Flujo-Volumen',
-    subtitulo: 'Evaluación funcional respiratoria pre y post-broncodilatador (PBD)',
+    subtitulo: 'Evaluación funcional respiratoria pre y posbroncodilatador (PBD)',
     // 📸 Propiedad de imagen del equipamiento
 
     descripcion: [
       'La Espirometría Computada es el estudio funcional respiratorio estándar de oro para medir la capacidad ventilatoria y los volúmenes pulmonares en movimiento. Evalúa la cantidad total de aire que los pulmones son capaces de inhalar y exhalar, así como la velocidad de los flujos aéreos.',
-      'El test con curva Flujo-Volumen pre y post-broncodilatador (PBD) permite diagnosticar patrones obstructivos y restrictivos, determinar si la limitación al flujo aéreo es reversible tras la administración de un aerosol broncodilatador, y evaluar la respuesta terapéutica en patologías de la vía aérea.'
+      'El test con curva Flujo-Volumen pre y posbroncodilatador (PBD) permite diagnosticar patrones obstructivos y restrictivos, determinar si la limitación al flujo aéreo es reversible tras la administración de un aerosol broncodilatador, y evaluar la respuesta terapéutica en patologías de la vía aérea.'
     ],
     // 1. Aplicaciones Principales
     aplicacionesPrincipales: [
@@ -1059,7 +1059,7 @@ export const serviciosDetalle = {
         descripcion: 'Diferenciación funcional de la limitación al flujo aéreo:',
         items: [
           'Asma: obstrucción variable con prueba broncodilatadora positiva (aumento significativo del FEV1 ≥ 12% y 200 ml).',
-          'EPOC: obstrucción bronquial persistente poco o nada reversible con índice FEV1/FVC post-BD menor al límite inferior normal (LIN).',
+          'EPOC: obstrucción bronquial persistente poco o nada reversible con índice FEV1/FVC pos-BD menor al límite inferior normal (LIN).',
           'Seguimiento y ajuste de dosis en tratamientos con corticoides inhalados y broncodilatadores LABA/LAMA.'
         ]
       },
@@ -1089,13 +1089,13 @@ export const serviciosDetalle = {
     },
     // 4. Preparación Previa y Pautas para el Paciente
     preparacion: [
-      'SUSPENSIÓN DE BRONCODILATADORES (Previa consulta médica): CONSULTAR con su medico si debe suspender inhaladores de rescate de acción corta (ej. Salbutamol, Bromuro de Ipratropio) 6 horas antes; y los de acción prolongada (ej. Formoterol, Salmeterol) 24 horas antes.',
+      'SUSPENSIÓN DE BRONCODILATADORES (Previa consulta médica): CONSULTAR con su médico si debe suspender inhaladores de rescate de acción corta (ej. Salbutamol, Bromuro de Ipratropio) 6 horas antes; y los de acción prolongada (ej. Formoterol, Salmeterol) 24 horas antes.',
       'Tabaco y Vapeo: NO fumar cigarrillos tradicionales ni usar vapeadores/cigarrillos electrónicos durante al menos 24 horas antes de la prueba.',
       'Estimulantes y Cafeína: Abstenerse de bebidas estimulantes (café, té, gaseosas, energizantes).',
       'Alimentación: No realizar comidas copiosas o pesadas en las 2 horas anteriores para permitir la expansión diafragmática completa.',
       'Prendas y Actividad: Asistir con ropa holgada que no comprima el tórax ni el abdomen. Evitar ejercicio físico intenso 1 hora antes.',
-      'Concurrir con el último hemograma realizado',
-      'Paciente con embarazo avanzado (+7 meses) sólo se le realiza el estudio si es de riesgo.'
+      'Concurrir con el último hemograma realizado.',
+      'Paciente con embarazo avanzado (+7 meses) solo se le realiza el estudio si es de riesgo.'
     ],
     // 5. Requisitos
     requisito:[
@@ -1118,7 +1118,7 @@ export const bebeData = {
   titulo: 'CYTEC Bebé & Pediatría',
   subtitulo: 'Espacios amables, seguros y respetuosos pensados especialmente para nuestros pequeños héroes',
   mision: [
-    'En CYTEC entendemos que la atención diagnóstica en bebés y niños requiere una mirada humana, afectuosa y de máxima contención. Hemos diseñado un entorno cálido que transforma la experiencia médica en un espacio libre de miedos y tensiones tanto para el niño como para su familia.',
+    'En CYTEC entendemos que la atención diagnóstica en bebés y niños requiere una mirada humana, afectuosa y de máxima contención. Contamos con una atención y profesionales que transforman la experiencia médica en un espacio libre de miedos y tensiones tanto para el niño como para su familia.',
     'Contamos con equipamiento tecnológico adaptado a la anatomía pediátrica, protocolos de reducción drástica de dosis de radiación y profesionales especializados en el trato con pacientes neonatales y pediátricos.'
   ],
   pilares: [

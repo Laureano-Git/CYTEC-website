@@ -98,7 +98,7 @@ import { bebeData, WHATSAPP_TURNOS_LA_PLATA } from '$lib/datos.js';
         </div>
         <div class="pie-foto">
         <h3>Entorno Libre de Miedos</h3>
-        <p>Salas especialmente diseñadas con contención familiar constante y reducción de dosis ALARA.</p>
+        <p>Salas especialmente diseñadas para facilitar la contención familiar constante y la reducción de dosis ALARA.</p>
         </div>
     </article>
 
