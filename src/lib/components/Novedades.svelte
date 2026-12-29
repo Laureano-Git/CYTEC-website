@@ -76,7 +76,7 @@
     position: absolute; 
     top: 0.75rem; 
     left: 0.75rem; 
-    background: var(--acento); 
+    background: var(--primario); 
     color: var(--blanco); 
     padding: 0.25rem 0.7rem; 
     border-radius: 4px; 

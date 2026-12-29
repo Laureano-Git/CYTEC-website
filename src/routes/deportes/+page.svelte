@@ -122,7 +122,7 @@ import { deportesData, WHATSAPP_TURNOS_LA_PLATA } from '$lib/datos.js';
         rel="noopener noreferrer" 
         class="btn btn-whatsapp"
         >
-        Coordinar Turno por WhatsApp
+        Pedir Turno por WhatsApp
         </a>
 
         <div class="info-adicional-dep">
@@ -488,11 +488,29 @@ SIDEBAR STICKY DEPORTES (Flota en todo el recorrido)
 .item-dep {
     font-size: 0.82rem;
     line-height: 1.45;
-    color: #4a5568;
+    color: var(--primario-oscuro);
 }
 
 .item-dep strong {
     color: var(--texto);
+}
+.btn-whatsapp {
+    display: block;
+    text-align: center;
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background: var(--acento);
+    color: var(--blanco);
+    font-weight: 700;
+    border-radius: var(--radio);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    transition: background var(--transicion), transform var(--transicion);
+}
+
+.btn-whatsapp:hover {
+    background: var(--acento-oscuro);
+    transform: translateY(-2px);
 }
 
 @media (max-width: 960px) {

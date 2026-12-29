@@ -156,7 +156,7 @@
     position: absolute;
     top: 1.25rem;
     left: 1.25rem;
-    background: rgba(10, 127, 181, 0.92);
+    background: rgba(87, 151, 163, 1);
     backdrop-filter: blur(6px);
     color: var(--blanco);
     padding: 0.4rem 0.9rem;
