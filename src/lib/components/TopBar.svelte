@@ -10,7 +10,7 @@
   <div class="contenedor fila">
     <span><Icono nombre="telefono" tam={16}/><b>La Plata: 221 425-7412</b></span>
     <span><Icono nombre="telefono" tam={16} /><b>Florencio Varela: (011) 4237-5458</b></span>
-    <span class="oculto-movil"><Icono nombre="reloj" tam={16} /><b>Lun a Vie 8-20 hs·Sáb 8-12 hs</b></span>
+    <!-- <span class="oculto-movil"><Icono nombre="reloj" tam={16} /><b>Lun a Vie 8-20 hs·Sáb 8-12 hs</b></span> -->
     <span class="acciones">
       <a class="btn whatsapp chico" href={WHATSAPP_TURNOS_LA_PLATA} target="_blank" rel="noopener"><Icono nombre="whatsapp" tam={16} /> Turnos WhatsApp</a>
       <a class="btn whatsapp chico" href={WHATSAPP_CONSULTAS_LAPLATA} target="_blank" rel="noopener"><Icono nombre="whatsapp" tam={16} /> Consultas WhatsApp</a>
