@@ -88,7 +88,7 @@ let entidadesFiltradas = $derived(
             />
         </div>
 
-        <div class="pills-filtro" role="group" aria-label="Filtrar por tipo de entidad">
+        <!--<div class="pills-filtro" role="group" aria-label="Filtrar por tipo de entidad">
             {#each tiposDisponibles as tipo}
             <button 
                 class="pill-btn" 
@@ -98,8 +98,8 @@ let entidadesFiltradas = $derived(
                 {tipo}
             </button>
             {/each}
-        </div>
-        </div>
+            </div>-->
+            </div> 
 
         <!-- Grilla de Entidades Filtradas -->
         {#if entidadesFiltradas.length > 0}
@@ -108,7 +108,7 @@ let entidadesFiltradas = $derived(
             <article class="tarjeta-cobertura">
                 <header class="header-entidad">
                 <h3>{entidad.nombre}</h3>
-                <span class="badge-tipo">{entidad.tipo}</span>
+                <!--<span class="badge-tipo">{entidad.tipo}</span>-->
                 </header>
                 <p>{entidad.detalle}</p>
             </article>
@@ -158,9 +158,9 @@ let entidadesFiltradas = $derived(
         <div class="item-cob">
             <strong>WhatsApp:</strong> +54 9 221 613-9002
         </div>
-        <div class="item-cob">
+        <!--<div class="item-cob">
             <strong>Sede Varela:</strong> Bartolomé Mitre Nº 40
-        </div>
+        </div>-->
         <div class="item-cob">
             <strong>Particulares:</strong> Ofrecemos planes de financiación para estudios de alta complejidad no cubiertos.
         </div>
