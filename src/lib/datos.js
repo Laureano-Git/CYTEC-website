@@ -478,8 +478,12 @@ export const serviciosDetalle = {
       'coordinación de radiofármaco, carnet de obra social y orden médica'
     ],
     // 6. Localidad donde se realiza
-    localidad:[
-      'La Plata - Calle 8 nº 607 e/ 44 y 45 - Lunes a Viernes: 8:00 a 16:00 hs.'
+    localidad:{
+      nombre: 'La Plata - Calle 8 nº 607 e/ 44 y 45.',
+      numero: '+54 9 221 613-9002'
+    },
+    numero:[
+      WHATSAPP_TURNOS_LA_PLATA
     ]
   },
   'tomografia': {
@@ -561,8 +565,12 @@ export const serviciosDetalle = {
       'Programa de Reconstrucción 3D.', 'Reconstrucción de imágenes 3D color (Workstation).'
     ],
     // 7. Localidad donde se realiza
-    localidad:[
-      'La Plata - Calle 8 nº 607 e/ 44 y 45 - Lunes a Viernes: 8:00 a 20:00 hs.'
+    localidad:{
+      nombre: 'La Plata - Calle 8 nº 607 e/ 44 y 45.',
+      numero: '+54 9 221 613-9002'
+    },
+    numero:[
+      WHATSAPP_TURNOS_LA_PLATA
     ]
   },
   'resonancia-magnetica': {
@@ -644,9 +652,14 @@ export const serviciosDetalle = {
       'Resonancia Magnética convencional.', 'RM con técnica Difusión-Perfusión.', 'RM Dinámica.','Artrorresonancia.','Resonancia de ATM.', 'RM con espectroscopía.'
     ],
     // 7. Localidad donde se realiza
-    localidad:[
-      'La Plata - Calle 8 nº 607 e/ 44 y 45 - Lunes a Viernes: 8:00 a 20:00 hs. Sábados: 8:00 a 12:00 hs.',
-      'Florencio Varela - Bartolomé Mitre Nº 40 - Lunes a Viernes: 9:00 a 15:00 hs.'
+    localidad:{
+      nombre: ['La Plata - Calle 8 nº 607 e/ 44 y 45.',
+          'Florencio Varela - Bartolomé Mitre Nº 40.'
+      ],  
+      numero: ['La Plata - 221 613-9002', 'Florencio Varela - 11 5338-8292']
+    },
+    numero:[
+      WHATSAPP_TURNOS_LA_PLATA
     ]
   },
   'radiologia-digital': {
@@ -721,9 +734,14 @@ export const serviciosDetalle = {
       'Rx Codo, Mano, Pie, etc.','Rx de Tórax.', 'Medición Comparativa de Miembros Inferiores.', 'Espinografía digital.'
     ],
     // 7. Localidad donde se realiza
-    localidad:[
-      'La Plata - Calle 8 nº 607 e/ 44 y 45 - Lunes a Viernes: 8:00 a 20:00 hs.',
-      'Florencio Varela - Bartolomé Mitre Nº 40 - Lunes a Viernes: 9:00 a 15:00 hs.'
+    localidad:{
+      nombre: ['La Plata - Calle 8 nº 607 e/ 44 y 45.',
+          'Florencio Varela - Bartolomé Mitre Nº 40.'
+      ],  
+      numero: ['La Plata - 221 613-9002', 'Florencio Varela - 11 5338-8292']
+    },
+    numero:[
+      WHATSAPP_TURNOS_LA_PLATA
     ]
   },
   'medicina-nuclear': {
@@ -799,8 +817,12 @@ export const serviciosDetalle = {
       'Estudios Cardiológicos.', 'Cortes Tomográficos mediante el uso del SPECT.', 'Linfografía radioisotópica.'
     ],
     // 7. Localidad donde se realiza
-    localidad:[
-      'Florencio Varela - Bartolomé Mitre Nº 40 - Lunes a Viernes: 9:00 a 15:00 hs.'
+    localidad:{
+      nombre: 'Florencio Varela - Bartolomé Mitre Nº 40.', 
+      numero: 'Florencio Varela - 11 5338-8292'
+    },
+    numero:[
+      WHATSAPP_TURNOS_VARELA
     ]
   },
   'mamografia-digital': {
@@ -875,8 +897,12 @@ export const serviciosDetalle = {
       'Biopsia con aguja gruesa con pistola automática.'
     ],
     // 7. Localidad donde se realiza
-    localidad:[
-      'La Plata - Calle 8 nº 607 e/ 44 y 45 - Lunes a Viernes: 8:00 a 20:00 hs.'
+    localidad:{
+      nombre: 'La Plata - Calle 8 nº 607 e/ 44 y 45.',
+      numero: '+54 9 221 613-9002'
+    },
+    numero:[
+      WHATSAPP_TURNOS_LA_PLATA
     ]
   },
   'ecografia': {
@@ -953,8 +979,12 @@ export const serviciosDetalle = {
       DOPPLER, GENERAL, ESPECIALES
     ],
     // 8. Localidad donde se realiza
-    localidad:[
-      'La Plata - Calle 8 nº 607 e/ 44 y 45 - Lunes a Viernes.'
+    localidad:{
+      nombre: 'La Plata - Calle 8 nº 607 e/ 44 y 45.',
+      numero: '+54 9 221 613-9002'
+    },
+    numero:[
+      WHATSAPP_TURNOS_LA_PLATA
     ]
   },
   'densitometria-osea': {
@@ -1029,8 +1059,12 @@ export const serviciosDetalle = {
       'Densitometría de cuerpo entero.', 'Análisis vertebral.', 'Software pediátrico.', 'Cadera periprotésica.', 'Antebrazo distal (muñeca).'
     ],
     // 8. Localidad donde se realiza
-    localidad:[
-      'La Plata - Calle 8 nº 607 e/ 44 y 45 - Lunes a Viernes.'
+    localidad:{
+      nombre: 'La Plata - Calle 8 nº 607 e/ 44 y 45.',
+      numero: '+54 9 221 613-9002'
+    },
+    numero:[
+      WHATSAPP_TURNOS_LA_PLATA
     ]
   },
   'espirometria-computada': {
@@ -1106,8 +1140,12 @@ export const serviciosDetalle = {
       
     ],
     // 8. Localidad donde se realiza
-    localidad:[
-      'La Plata - Calle 8 nº 607 e/ 44 y 45 - Lunes a Viernes.'
+    localidad:{
+      nombre: 'La Plata - Calle 8 nº 607 e/ 44 y 45.',
+      numero: '+54 9 221 613-9002'
+    },
+    numero:[
+      WHATSAPP_TURNOS_LA_PLATA
     ]
   }
 

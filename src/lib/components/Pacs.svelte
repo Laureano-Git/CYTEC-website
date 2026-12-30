@@ -124,7 +124,7 @@ import { pacsData } from '$lib/datos.js';
     justify-content: space-between;
     align-items: center;
     gap: 2rem;
-    box-shadow: 0 8px 24px rgba(10, 127, 181, 0.2);
+    box-shadow: 0 8px 24px rgba(87, 151, 163, 0.5);
 }
 
 .cta-info h3 {

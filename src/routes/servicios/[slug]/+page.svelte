@@ -185,21 +185,57 @@ let servicio = $derived(data.servicio);
         <span class="badge-atencion">Atención Especializada</span>
         <h3>Solicitá tu Turno</h3>
         <p>Coordiná tu estudio con antelación enviando tu prescripción médica.</p>
-        <a 
-        href={WHATSAPP_TURNOS_LA_PLATA} 
-        target="_blank" 
-        rel="noopener noreferrer" 
-        class="btn btn-whatsapp"
-        >
-        Coordinar por WhatsApp
-        </a>
+        {#if Array.isArray(servicio.localidad.nombre) && servicio.localidad.nombre.length > 1}
+            <strong>Sedes:</strong>
+            <ul>
+                {#each servicio.localidad.nombre as sede}
+                    <li>
+                        <a 
+                            href={sede.numero}
+                            target="_blank" 
+                            rel="noopener noreferrer" 
+                            class="btn btn-whatsapp"
+                        >
+                            Coordinar en {sede}
+                        </a>
+                    </li>
+                {/each}
+            </ul>
+        {:else}
+            <a 
+                href={servicio.numero}
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="btn btn-whatsapp"
+            >
+                Coordinar por WhatsApp
+            </a>
+        {/if}
 
         <div class="info-adicional">
         <div class="dato-util">
-            <strong>Sede:</strong> Sede Central La Plata (Calle 8 Nº 607)
+        {#if Array.isArray(servicio.localidad.nombre) && servicio.localidad.nombre.length > 1}
+            <strong>Sedes:</strong>
+            <ul>
+                {#each servicio.localidad.nombre as sede}
+                    <li>{sede}</li>
+                {/each}
+            </ul>
+        {:else}
+            <strong>Sede:</strong> {servicio.localidad.nombre}
+        {/if}
         </div>
         <div class="dato-util">
-            <strong>WhatsApp:</strong> +54 9 221 613-9002
+        {#if Array.isArray(servicio.localidad.nombre) && servicio.localidad.nombre.length > 1}
+            <strong>WhatsApps:</strong>
+            <ul>
+                {#each servicio.localidad.numero as numero}
+                    <li>{numero}</li>
+                {/each}
+            </ul>
+        {:else}
+            <strong>WhatsApp:</strong> {servicio.localidad.numero}
+        {/if}    
         </div>
         <div class="dato-util">
             <strong>Informes:</strong> Disponibles en línea mediante Portal PACS.
@@ -534,6 +570,7 @@ let servicio = $derived(data.servicio);
     font-weight: 700;
     border-radius: var(--radio);
     text-decoration: none;
+    margin-bottom: 12px;
     letter-spacing: 0.03em;
     transition: background var(--transicion), transform var(--transicion);
 }
@@ -549,6 +586,7 @@ let servicio = $derived(data.servicio);
     border-top: 1px solid var(--gris-borde);
     display: flex;
     flex-direction: column;
+    gap: 12px;
     gap: 0.65rem;
 }
 
