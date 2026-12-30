@@ -186,7 +186,6 @@ let servicio = $derived(data.servicio);
         <h3>Solicitá tu Turno</h3>
         <p>Coordiná tu estudio con antelación enviando tu prescripción médica.</p>
         {#if Array.isArray(servicio.localidad.nombre) && servicio.localidad.nombre.length > 1}
-            <strong>Sedes:</strong>
             <ul>
                 {#each servicio.localidad.nombre as sede}
                     <li>
