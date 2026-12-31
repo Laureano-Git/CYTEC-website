@@ -8,7 +8,13 @@
 
 <header class="header">
   <div class="contenedor fila">
-    <a href="/" class="logo" aria-label="CYTEC La Plata — inicio">CYTEC<small>La Plata</small></a>
+  <a href="/" class="logo">
+  <img
+    src="/img/logo_ins.png"
+    alt="CYTEC — Diagnóstico por Imágenes (ir al inicio)"
+    class="logo-img"
+  />
+</a>
 
     <!-- Botón hamburguesa: sólo visible en móvil -->
     <button class="hamburguesa" aria-label="Abrir menú" aria-expanded={movilAbierto} onclick={() => (movilAbierto = !movilAbierto)}>
@@ -53,22 +59,18 @@
     position: relative; /* Contexto de posicionamiento para el nav móvil */
   }
 
-  .logo { 
-    font-weight: 700; 
-    font-size: 1.6rem; 
-    color: var(--primario); 
-    letter-spacing: 0.05em; 
-    line-height: 1; 
-  }
+.logo {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem; /* Resguarda el espacio libre alrededor de la marca */
+  text-decoration: none;
+}
 
-  .logo small { 
-    display: block; 
-    font-size: 0.6rem; 
-    font-weight: 600; 
-    color: var(--texto); 
-    letter-spacing: 0.2em; 
-    text-transform: uppercase; 
-  }
+.logo-img {
+  height: 44px;            /* Fijás solo la altura (podés ajustarla entre 40px y 52px) */
+  width: auto;             /* Clave: evita condensar o expandir el logo */
+  display: block;
+}
 
   ul { 
     list-style: none; 
